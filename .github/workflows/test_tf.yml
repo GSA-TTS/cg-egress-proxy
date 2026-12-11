@@ -22,4 +22,4 @@ jobs:
         with:
           persist-credentials: false
       - name: terraform test
-        uses: dflook/terraform-test@e239c64d00d5de45defc98d93ef5318adbc47f30 # v3.1.0
+        uses: dflook/terraform-test@ac8f7bb34bc9cb06d523ce2a0e14df271d2316fb # v3.1.3
